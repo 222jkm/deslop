@@ -1,0 +1,4 @@
+interface:
+  display_name: "Deslop"
+  short_description: "Remove AI writing and design habits; keep facts"
+  default_prompt: "Use $deslop to write or revise this material with clear language, useful content, and checks for changes in meaning."
