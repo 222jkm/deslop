@@ -62,7 +62,17 @@ For an audit, ask the skill to report changes. For an edit, ask it to change the
 
 ## Update
 
-Ask your agent to update the installed deslop repository with `git pull --ff-only`. It must check for local changes first and preserve them.
+Paste this into the agent where you installed the skill:
+
+```text
+Update my installed deslop skill from https://github.com/222jkm/deslop.
+Find the existing installation and preserve any local changes.
+Pull the latest main branch with git pull --ff-only.
+Verify that the installed commit matches origin/main.
+Tell me if I need to start a new session to load the update.
+```
+
+For an unchanged Git installation, the agent can run `git pull --ff-only` from the installed skill folder. If local changes or a different install method prevent the update, it must report the issue before replacing files. Start a new session to use the updated instructions.
 
 ## Optional text scan
 

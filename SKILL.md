@@ -1,11 +1,19 @@
 ---
 name: deslop
-description: "Remove AI writing habits and needless design elements when drafting, revising, or reviewing prose, interface copy, papers, reports, and slides. Use for deslop, humanize, plain-language edits, and copy cleanup. Covers rhetorical contrasts, unsolicited disclaimers, object personification, redundant microcopy, and generic visual patterns."
+description: "Remove AI writing habits and needless design elements when drafting, revising, or reviewing prose, interface copy, papers, reports, and slides. Use for deslop, humanize, plain-language edits, and copy cleanup. Covers generalized object-as-actor phrasing, technical slogans, rhetorical contrasts, repeated qualifications, redundant microcopy, and decorative layouts."
 ---
 
 # Deslop
 
 Remove empty language/elements; preserve meaning and useful specificity. Instructions use shorthand; deliverables use natural language suited to reader, author, and medium.
+
+## Required default style
+
+Use ordinary descriptions of measurements, physical relationships, observations, conditions, and actions. Keep replies short unless detail is requested. Use natural passive wording when the actor is immaterial. Review the subject–verb relationship throughout the text; this is a general sentence-pattern rule, not a list of banned verbs or just a ban on obvious personification. Technical possibility does not exempt object-as-actor wording (L11–L12).
+
+Remove compressed technical slogans, announcements of importance or document structure, repeated qualifications, invented contrasts, dramatic fragments, vague approval, unexplained shorthand, added meaning, and repeated summaries. Use modest labels and spacing needed to read the material. Do not add decorative eyebrows, chapter labels, cards, oversized headings, or an introduction/conclusion template. Do not describe a document as a work log unless requested.
+
+Keep essential assumptions, measured limits, and test conditions with the relevant result, stated once in ordinary text. Do not add meta commentary, generic disqualifiers, or compliance notes. L01 still requires factual accuracy and material uncertainty; do not turn a qualified result into an unconditional claim by deleting its conditions.
 
 ## Work
 
@@ -59,10 +67,12 @@ L04. Rhetorical replacement: `not X but Y`; `not merely/just/only`; `less X, mor
 
 L05. Unsolicited non-implication: `X, Y, and Z do not imply A, B, and C`; `this doesn't mean`; `that is not to say`; `should not be confused with`; `doesn't automatically make`; `shouldn't be taken as`; `nothing here suggests`; `doesn't claim to`. Remove invented worries/lists of things never promised. Keep real boundary affecting interpretation.
 
-Keep a negative clause supplying evidence, preventing a plausible consequential error, answering an actual question, or defining required scope. Cut unsolicited qualifications. Preserve material limits when uncertain; positive rewrites must be logically equivalent.
+Keep a negative clause supplying evidence, preventing a plausible consequential error, answering an actual question, or defining required scope. Put a material limit beside its result once. Remove repeated qualification labels, disclaimers in captions/footers, and defensive statements about what the document does not claim. Preserve the actual condition in ordinary prose; positive rewrites must be logically equivalent.
+
+- Avoid: `Bench test only. Not tested in the field. No field validation.` Prefer: `Tested on the bench; field performance is untested.` Do not repeat the same qualification beside every figure.
 
 - `It groups orders by region. This does not imply growth, quality, or resilience.` → `It groups orders by region.`
-- `The observational study found an association. It does not establish causation.` → keep both facts; e.g. `The observational study found an association but did not establish causation.` This is a necessary inference limit. `Causality remains untested` would add a different claim about testing; do not substitute it.
+- `The observational study found an association. It does not establish causation.` → keep both facts: `An association was observed; causation was not established.` This is a necessary inference limit. `Causality remains untested` would add a different claim about testing; do not substitute it.
 
 L06. Negative tails/reassurance: `no fluff`, `no fuss`, `no guessing`, `no compromise`, `no unnecessary complexity`, `without the hassle`, `never X`, repeated `No… No…`. Cut unsupported/unasked assurances. Keep real pricing, exclusions, destructive consequences.
 
@@ -74,21 +84,39 @@ L07. Absent critics: `Some might say`, `you may be wondering`, `skeptics will ar
 
 L08. Run-up: `Here's the thing`, `Let's be clear`, `At its core`, `What truly matters`, `Imagine a world`, `In today's fast-paced landscape`, rhetorical question answered immediately. Begin with fact/action. Keep questions in interviews, exercises, real research questions, useful navigation.
 
-L09. Closing performance: `That's the difference`, `And that changes everything`, `The future is…`, `A small shift. A profound impact.`, `In short`, `Ultimately`, summary after every section. End when content ends. Keep requested abstract, decision summary, substantive conclusion with distinct purpose.
+L09. Closing performance: `That's the difference`, `And that changes everything`, `The future is…`, `A small shift. A profound impact.`, `In short`, `Ultimately`, summary after every section. End when content ends. Remove dramatic fragments and repeated closing summaries. Keep an abstract or conclusion only when requested or required, with a distinct purpose.
+
+- Avoid: `One assumption. Three failures. Everything changes.` Prefer: `The same assumption was used in three failed tests.` Do not add a causal claim unless it was established.
 
 L10. Manufactured profundity: `clarity is a practice`, `where precision meets purpose`, `quiet confidence`, `the space between X and Y`; metaphor posing as explanation. Replace with supported mechanism/observation/decision. Delete if empty.
 
 ### Subjects and verbs
 
-L11. Decorative agency/personification: `architecture invites failure`, `data wants`, `results speak`, `interface understands`, `design celebrates`, `report tells a story`, `silence speaks volumes`, `roadmap promises`. Use literal mechanism, responsible actor, measured effect, location.
+L11. Generalized object-as-actor phrasing. Review any inanimate object, abstraction, method, geometric feature, document, or result used as an active agent. This includes mild, familiar technical shorthand as well as obvious Claudisms. It can occur with thousands of verbs: a change from `gives` to `provides`, `reveals`, `captures`, `guides`, or another verb does not fix the sentence pattern. Do not excuse the construction because the object can literally perform the operation. Describe the property, relationship, measurement, location, or operation directly; use natural passive wording when appropriate.
 
-- `The architecture invites failure.` → known mechanism: `A single database outage stops all writes.` Unknown mechanism: `The architecture has reliability risks.` Never invent single point of failure.
-- `The letter sits on the computer.` → `The letter is on the computer.` If digital file established: `The letter is saved on the computer.` Paper/digital differ; don't assume.
-- `Motor drives shaft`; `Server rejects expired tokens`; `Table lists results`; `File is on disk`: literal function/location; keep. Requested literary personification: respect scope. Otherwise favor literal wording here.
+These are wording examples, not permission to invent the facts in a replacement. Preserve known actors, causes, uncertainty, and scope under L01.
 
-L12. Passive/missing actor: `It was decided`, `mistakes were made`, `it is believed`. Name known actor/source. Keep passive when actor unknown/immaterial or experimental emphasis requires. Never invent responsibility. `Samples were stored at −20 °C` is useful.
+| Avoid | Prefer |
+|---|---|
+| `The drone gives us aerial imagery.` | `Aerial imagery is recorded using the drone.` |
+| `The sensor tells us the room temperature.` | `Room temperature is measured with the sensor.` |
+| `The software finds duplicate invoices.` | `Duplicate invoices are identified using the software.` |
+| `The contract sets the delivery deadline.` | `The delivery deadline is specified in the contract.` |
+| `The questionnaire captures customer preferences.` | `Customer preferences are recorded through the questionnaire.` |
+| `The map guides visitors to the entrance.` | `The route to the entrance is marked on the map.` |
+| `Its normal gives the axle direction.` | `The axial direction is given by the normal to the rim plane.` |
+| `Edge rays meet the section at E1 and E2.` | `E1 and E2 are the intersections of the image rays and the section line.` |
+| `The decision sits with the manager.` | `The manager is responsible for the decision.` |
+| `The uncertainty lives in the forecast.` | `The forecast is uncertain.` |
+| `The argument leans on historical precedent.` | `Historical precedent is used to support the argument.` |
+| `The numbers whisper what management will not say.` | `The reported figures are inconsistent with management's statement.` |
+| `The method refuses to assume constant speed.` | `Constant speed is not assumed in the method.` |
 
-L13. Inflated copulas: `serves as`, `stands as`, `acts as a testament`, `boasts`, `features an impressive`. Use `is`, `has`, actual operation. Keep `serves as a control` when role is claim.
+For an unspecified metaphor, do not invent a mechanism to replace it. `The architecture invites failure` needs a known failure mechanism; otherwise state the identified risk with its actual evidence. Do not leave a metaphorical replacement such as `the architecture punishes recovery`.
+
+L12. Natural passive descriptions. Do not force active voice or invent an actor. When the actor is unknown or immaterial, retain ordinary passive statements: `The samples were stored at −20 °C`; `The file was saved as a PDF`; `Payment is required before shipment`; `The axial direction is given by the normal to the rim plane`. These are complete technical descriptions. Do not rewrite them as an inanimate object performing an action. When responsibility matters, retain or identify the known person/organization: `The contractor damaged the cable`. Do not use passive wording to conceal that responsibility.
+
+L13. Inflated copulas: `serves as`, `stands as`, `acts as a testament`, `boasts`, `features an impressive`. Use `is`, `has`, actual operation. For a stated experimental role, use ordinary wording: `The untreated group was used as a control`.
 
 L14. Nominalization/verb stacks: `perform an assessment`, `facilitate the enablement`, `provide the capability to`. Prefer `assess`, `enable`, literal action. Preserve domain/legal meanings.
 
@@ -96,11 +124,15 @@ L15. Vague causes/trailing commentary: `highlighting`, `underscoring`, `showcasi
 
 ### Evidence and specificity
 
-L16. Inflated significance: `pivotal`, `groundbreaking`, `revolutionary`, `landmark`, `unprecedented`, `game-changing`, `transformative`. Supply actual novelty/comparison/evidence; otherwise remove adjective. `First` needs defined search/scope.
+L16. Inflated significance: `pivotal`, `groundbreaking`, `revolutionary`, `landmark`, `unprecedented`, `game-changing`, `transformative`. Remove announcements such as `the key insight`, `this matters`, and `the important takeaway`; state the actual finding. Supply evidence for novelty/comparison; otherwise remove the claim. `First` needs defined search/scope.
+
+- Avoid: `The key insight is that the outlet temperature was higher.` Prefer: `The outlet temperature was higher.`
 
 L17. Sales verbs: `unlock`, `unleash`, `elevate`, `empower`, `supercharge`, `seamless`, `effortless`, `intuitive`, `cutting-edge`, `best-in-class`, `world-class`, `powerful`, `next-generation`, `streamline`, `reimagine`. Say who can do what. Keep literal technical senses. Replacing `seamless` with `smooth` doesn't repair claim.
 
-L18. Stock filler: `delve`, `tapestry`, `landscape`, `realm`, `foster`, `leverage`, `robust`, `holistic`, `comprehensive`, `nuanced`, `genuinely`, `importantly`, `it's worth noting`. What fact does word add? Simplify/delete where empty. Requested comprehensive scope remains real requirement.
+L18. Stock filler: `delve`, `tapestry`, `landscape`, `realm`, `foster`, `leverage`, `robust`, `holistic`, `comprehensive`, `nuanced`, `genuinely`, `importantly`, `it's worth noting`. What fact does word add? Simplify/delete where empty. Requested comprehensive scope remains a real requirement. Replace vague approval such as `a robust, powerful, reliable pipeline` with the available measured rate, duration, errors, and conditions; omit the approval if evidence is absent.
+
+- Avoid: `The test ran for 30 minutes without errors, demonstrating a robust system.` Prefer: `No errors occurred during the 30-minute test.` A short test does not establish unrestricted reliability.
 
 L19. Borrowed authority: `experts agree`, `studies show`, `industry-leading`, `widely recognized`, `many believe`, `proven`. Attribute evidence/actual scope. Missing evidence: narrow supported statement or flag source gap outside copy. No invented citation/consensus.
 
@@ -108,7 +140,9 @@ L20. Empty connection: `deeply rooted in`, `intertwined with`, `at the intersect
 
 L21. Qualifier stacks: `perhaps somewhat relatively quite`, `generally typically often`. Preserve evidence-based uncertainty; trim redundant softening. `May reduce risk` cannot become `reduces risk` through cleanup.
 
-L22. False specificity: plausible details added to replace generic prose still need evidence. Verify or omit; ask only for required missing facts. L01 governs factual preservation.
+L22. False specificity and added meaning: replacement details need evidence. Verify or omit; ask only for required missing facts. Do not upgrade correlation to confirmation, a passing calculation to field accuracy, or a result under stated conditions to a general property. Do not add motives, causal explanations, importance, or emotional interpretation. L01 governs factual preservation.
+
+- Avoid: `The correlated results confirm that the treatment works.` Prefer, when that is the evidence: `The two measurements were correlated.`
 
 ### Rhythm, structure, typography
 
@@ -124,15 +158,21 @@ L26. Invented compounds: `decision-ready`, `trust-first`, repeated `purpose-buil
 
 L27. Decorative markup: bold lead-in on every bullet, title case everywhere, emoji headers, horizontal rules each section, nested lists for connected prose, numbering without order/rank/reference. Paragraphs for reasoning; lists for parallel items; numbering for order/stable references; tables for comparisons.
 
-L28. Empty headings/eyebrows: remove decorative labels above titles, e.g. `01 // INSIGHTS`. Use informative headings; move necessary identifiers into heading/metadata/navigation. Required section/figure/standard numbers stay. L29 covers repeated heading text.
+L28. Empty headings/eyebrows: remove decorative labels above titles, e.g. `01 // INSIGHTS`, chapter labels, and oversized headings. Use only modest headings needed to locate material. Do not impose essay/report introductions, conclusions, or chapter structure on a requested plain document. Required section/figure/standard identifiers stay. L29 covers repeated heading text.
 
-L29. Writing about writing: heading repeated in first sentence, `This report explores`, `In the next section we will`, `Below is a detailed breakdown`, `The purpose of this document is`, repeated abstracts/summaries. State subject/result. Keep required contract/specification scope and useful cross-references.
+L29. Writing about writing: heading repeated in first sentence, `This report explores`, `In the next section we will`, `Below is a detailed breakdown`, `The purpose of this document is`, repeated abstracts/summaries. State the subject/result directly. Cut document announcements, descriptions of how the answer is organized, and comments praising the writing or its compliance. Keep required contract/specification scope and necessary cross-references.
+
+- Avoid: `This report explores progress and presents the next steps.` Prefer: start with the actual progress or next action.
 
 L30. Wrong reader: re-explaining agreed context, teaching experts basics, unexplained specialist abbreviations for novices. Action/result early; needed background only. Keep teaching content in teaching material.
 
 L31. Chat/draft residue: `Certainly!`, `Great question`, `as an AI`, offers to continue, `let me know`, TODO prompts, prompt constraints, editorial notes, placeholders, irrelevant cutoff caveats. Remove. Material access/source uncertainty belongs in handoff or real limitations.
 
-L32. Overcompression: fragments conceal actor/scope/relation/units; jargon density; telegraphic final prose when full prose needed. Restore grammar/connective meaning. Shorter helps only while information remains clear. Necessary explanation may be long.
+L32. Overcompression and unexplained shorthand: cut repetition while retaining grammar, relations, units, conditions, and meaning. Do not compress technical explanations into slogans, noun stacks, or dramatic fragments. Explain unfamiliar terms needed by the reader. A short sentence must still say what was measured or how quantities are related.
+
+- Avoid: `Rim pose gives direction; LiDAR gives scale.` Prefer: `The axial direction is estimated from the rim plane. Scale is estimated from the range.` Retain any uncertainty in both estimates.
+- Avoid: `The fit holds across views.` Prefer a verified result such as `The prediction error was below 4 px in three frames` only when those values are supported. Otherwise describe the available result without invented numbers.
+- Avoid: `Rear fail; scale bad; geometry unresolved.` Prefer: `The rear-frame fit failed. Scale remains unresolved.`
 
 ## Interface copy and visual design
 
@@ -170,7 +210,7 @@ D03. Palette: real brand/context, contrast, coherent semantic colors. No default
 
 D04. Counter-template: avoid replacing generic SaaS with generic cream/oatmeal + serif + mono + terracotta/sage. Choose from actual subject/brand/imagery/package design/audience/medium. Color/font swap alone doesn't establish originality. No apothecary styling imposed on inventory screen.
 
-D05. Containers: remove decorative fingernail tabs/repeated card-in-card borders. Use spacing/alignment/dividers/type hierarchy. Cards may group independent actionable objects. Prioritize actual workspace; keep secondary details compact. Avoid forced equal grids or arbitrary asymmetry. Preserve scan order at narrow widths.
+D05. Containers: remove decorative fingernail tabs/repeated card-in-card borders. Use spacing/alignment/dividers/type hierarchy. Use a card only when a distinct selectable or actionable item needs it. Do not add decorative cards to reports or explanatory pages. Prioritize actual workspace; keep secondary details compact. Avoid forced equal grids or arbitrary asymmetry. Preserve scan order at narrow widths.
 
 D06. Icons/emoji: no decorative emoji in controls/headings. Preserve user content/genuine emoji functions. Functional icons: consistent set/weight and monochrome or coherent single-palette colors; clear meaning; accessible names for icon buttons; redundant decorative icons hidden from accessibility tree. No automatic icon for each label.
 
@@ -203,7 +243,7 @@ Retain domain-specific meaning below.
 
 - Separate requirements/observations/proposals. Preserve `shall/must`, `should`, `may`, `can`, prohibitions, tolerances, acceptance criteria, ranges, preconditions, failure behavior, contracts, versions.
 - One term/concept; acronyms for audience. Keep domain distinctions, formulas, code, commands, paths, parameter names, tables, symbols, standards, mandated text.
-- Reports: result/decision early where appropriate; retain assessable method/evidence. Cosmetic report must not replace requested investigation/action.
+- Reports: retain assessable methods, conditions, measurements, results, failed checks, and next actions. Put compact text beside the relevant pictures when a dense visual document is requested. Do not add a cover, introduction, conclusion, repeated summaries, or decorative section structure by default. Preserve readable type and figure detail; remove repetition and empty wrappers before reducing font size. Cosmetic report must not replace requested investigation/action.
 - Instructions: actor/action, prerequisites/order/measurable completion. Warnings by actual hazard/choice. Keep required warnings/consequences; avoid hypothetical checklists.
 - If ASD-STE100 requested: direct words, consistent terms, simple grammar, short sentences; exact technical names/modality. Don't claim formal compliance without applicable checks/dictionary.
 - Legal/regulatory content: preserve rights, commitments, exclusions, required disclaimers; exact quotations stay exact.
@@ -213,7 +253,7 @@ Retain domain-specific meaning below.
 - Determine audience/decision/narrative/template/count/duration from request/context. Evidence first. One useful point/slide where content permits; split only when useful/in scope.
 - Titles: supported claim or precise topic. Language rules apply to titles/footers too.
 - Keep conditions, n, baselines, units, legend, uncertainty, sources, dates. Supporting detail may move to notes/appendix when appropriate/accessible. Keep material caveat with claim audience must assess.
-- Charts/tables carry evidence; no ornamental metrics/fake graphics. Preserve axes, denominator, units, intervals, sample size, series, honest scales.
+- Use charts/tables for evidence; no ornamental metrics/fake graphics. Preserve axes, denominator, units, intervals, sample size, series, honest scales.
 - Concise slide fragments allowed; notes/prose need grammar. Avoid forced three-column cards, identical bullet rhythm, constant bold lead-ins, takeaway bars everywhere.
 - Compress repetition/restructure evidence. Never fit by unreadable type or deleted material limit.
 - Render intended aspect ratio; inspect changed slides/global effects: overflow, clipping, wraps, figure legibility, source contrast, table density, font substitution, title placement, notes retention.
